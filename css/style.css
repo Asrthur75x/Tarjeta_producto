@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 16px; /*1rem = 10px */
+    font-family: "Poppins", sans-serif;
+    background: #f3e4d6;
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+}
+
+
+img{
+    width: 100%;
+}
+
+.contenedor{
+    width: min(90%, 120rem);
+    background-color: #fff;
+    border-radius: 1rem;    
+    img{
+        border-radius: 1rem 1rem 0 0;
+    }
+
+    .pc {
+        display: none;
+    }
+
+    .movil {
+        display: block;
+    }
+
+    .info{
+        margin: 2rem 4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        h1{
+            line-height: 1;
+        }
+
+        p{
+            color: #8e8e8e;
+        }
+
+        .separa{
+            letter-spacing: .5rem;
+        }
+
+        .precio{
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+
+            .principal{
+                font-size: 3rem;
+                font-weight: 700;
+                color: #24865a;
+            }
+
+            .segundo{
+                text-decoration: line-through;
+            }
+        }
+
+        button{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.3rem;
+            border: none;
+            background: #24865a;
+            color: #fff;
+            border-radius: .5rem;
+            font-weight: 700;
+            font-size: 1.5rem;
+            img{
+                width: 2rem;
+            }
+        }
+
+        button:hover{
+            cursor: pointer;
+            transition: 0.3s;
+            background-color: #1b6443;
+        }
+    }
+}

@@ -1,0 +1,25 @@
+@media (min-width: 768px) {
+  
+    .contenedor{
+        display: flex;
+        width: 70rem;
+        height: 50rem;
+
+        img{
+            border-radius: 1rem 0 0 1rem; 
+        }
+
+        .pc {
+            display: block;
+        }
+
+        .movil {
+            display: none;
+        }
+
+        .info{
+            margin: 5rem 4.5rem;
+            gap: 2.3rem;
+        }
+  }
+}
